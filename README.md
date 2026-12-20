@@ -8,10 +8,10 @@ Use the same team as Midterm 2. Replace the role labels below with the actual st
 
 | Team member | Main part | Files / features |
 |---|---|---|
-| Member 1 | Home | `public/index.html`, `public/css/home.css`, `public/js/home.js`, shared `public/js/theme.js` (Dark/Light and Scroll to Top on all pages) |
-| Member 2 | Tours | `public/tours.html`, `public/css/tours.css`, `public/js/tours.js` (fetch, search, category filter and sorting) |
-| Member 3 | About | `public/about.html`, `public/css/about.css`, `public/js/about.js`, shared `public/js/navigation.js` (modal and burger menu) |
-| Member 4 | Contact | `public/contacts.html`, `public/css/contacts.css`, `public/js/contacts.js` (form validation, character counter and POST booking) |
+| Miras | Home | `public/index.html`, `public/css/home.css`, `public/js/home.js`, shared `public/js/theme.js` (Dark/Light and Scroll to Top on all pages) |
+| Asylbek | Tours | `public/tours.html`, `public/css/tours.css`, `public/js/tours.js` (fetch, search, category filter and sorting) |
+| Yeldar | About | `public/about.html`, `public/css/about.css`, `public/js/about.js`, shared `public/js/navigation.js` (modal and burger menu) |
+| Alikhan | Contact | `public/contacts.html`, `public/css/contacts.css`, `public/js/contacts.js` (form validation, character counter and POST booking) |
 | Shared team work | Server, database and admin | `server.js`, `db.js`, `setup.js`, `database/`, `public/admin.html`, `public/js/admin.js` |
 
 Each student must commit their own work to the original Midterm 2 GitHub repository. Do not invent commit history.
